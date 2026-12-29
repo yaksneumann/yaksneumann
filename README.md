@@ -4,8 +4,6 @@ I'm a frontend developer in Israel with 8+ years of experience. I build Angular 
 
 **[Portfolio](https://yaksneumann.github.io/)** &nbsp; **[Download CV](https://yaksneumann.github.io/Yakov_Neumann_CV.pdf)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/yakov-neumann)**
 
-**Email:** YakovNeumann@gmail.com ([write in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=YakovNeumann@gmail.com))
-
 ### What I'm doing now
 
 Frontend & AI Engineer at Ness Technologies. I lead the AI-assisted migration of a large ASP.NET system from VBScript, which only runs in Internet Explorer, to JavaScript that runs in every modern browser.
