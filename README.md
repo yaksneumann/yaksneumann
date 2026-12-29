@@ -2,7 +2,9 @@
 
 I'm a frontend developer in Israel with 8+ years of experience. I build Angular apps people use all day, and I move old enterprise systems to modern JavaScript.
 
-**[Portfolio](https://yaksneumann.github.io/)** &nbsp; **[Download CV](https://yaksneumann.github.io/Yakov_Neumann_CV.pdf)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/yakov-neumann)** &nbsp; **[Email](mailto:YakovNeumann@gmail.com)**
+**[Portfolio](https://yaksneumann.github.io/)** &nbsp; **[Download CV](https://yaksneumann.github.io/Yakov_Neumann_CV.pdf)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/yakov-neumann)**
+
+**Email:** YakovNeumann@gmail.com ([write in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=YakovNeumann@gmail.com))
 
 ### What I'm doing now
 
