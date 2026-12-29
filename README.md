@@ -1,37 +1,30 @@
-# Hi there, I'm Yakov 👋
+<a href="https://yaksneumann.github.io/"><img src="banner.jpg" alt="Yakov Neumann, frontend developer. Old VBScript turns into modern JavaScript under a round lens." width="100%"></a>
 
-## Frontend Developer | Angular Specialist
+I'm a frontend developer in Israel with 8+ years of experience. I build Angular apps people use all day, and I move old enterprise systems to modern JavaScript.
 
-I'm a detail-oriented Frontend Developer with 7 years of experience building high-performance web and hybrid applications. I specialize in Angular/TypeScript and have a passion for creating user-centric interfaces with seamless functionality.
+**[Portfolio](https://yaksneumann.github.io/)** &nbsp; **[Download CV](https://yaksneumann.github.io/Yakov_Neumann_CV.pdf)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/yakov-neumann)** &nbsp; **[Email](mailto:YakovNeumann@gmail.com)**
 
-### 🚀 What I Do
+### What I'm doing now
 
-- Build scalable SPAs and PWAs using **Angular** and **TypeScript**
-- Optimize frontend performance (achieved up to 30% faster load times)
-- Develop hybrid mobile applications with **Ionic**
-- Implement robust state management with **RxJS** and **NgRx**
-- Create automated testing solutions using **Playwright** and unit tests
+Frontend & AI Engineer at Ness Technologies. I lead the AI-assisted migration of a large ASP.NET system from VBScript, which only runs in Internet Explorer, to JavaScript that runs in every modern browser.
 
-### 💼 Professional Experience
+### Work I'm proud of
 
-- Built applications serving 3K+ users across multiple clients
-- Developed a PWA for Israel Postal Company that reduced processing time by 40%
-- Created hybrid apps used by 1K+ workers daily
-- Integrated complex APIs including Zoom, payment systems, and Bluetooth printing
+- **Israel Postal Company:** an Angular PWA that cut package processing time by 40% through barcode automation, and a hybrid mobile app used by 1,000+ postal workers every day.
+- **HiBob:** features for a global SaaS product, with unit and Playwright tests.
+- **ONE Technologies:** Angular web, PWA and hybrid apps serving 3,000+ users, including Zoom, payment and Bluetooth printing integrations.
 
-### 🛠️ Tech Stack
+### Projects to look at
 
-**Frontend:** Angular, TypeScript, JavaScript (ES6+), RxJS, NgRx, HTML, CSS, Ionic, PWA
+| Project | What it shows |
+| --- | --- |
+| [dynamic-table](https://github.com/yaksneumann/dynamic-table) | A reusable, type-safe Angular table: search, filters, three edit modes, virtual scrolling and Hebrew (RTL) support |
+| [contact-manager](https://github.com/yaksneumann/contact-manager) | An offline-first Angular PWA that queues changes and syncs them later. [Live demo](https://contact-manager-lyart-two.vercel.app) |
+| [il-space-pioneers](https://github.com/yaksneumann/il-space-pioneers) | A multi-step application form and recruiter dashboard for an imaginary space mission, with Angular and Supabase. [Live demo](https://il-space-pioneers.vercel.app) |
+| [trainee-dashboard](https://github.com/yaksneumann/trainee-dashboard) | Angular Material data management with filtering and drag-and-drop charts |
 
-**Tools:** GitHub, CI/CD, Postman, Swagger, Figma, Storybook, Playwright
+### What I work with
 
-**Additional:** Node.js, .NET, YAML, REST APIs
-
-### 🎯 What Drives Me
-
-I thrive in fast-paced environments where I can deliver measurable improvements to product quality and user experience. I'm known for rapidly mastering new technologies, writing clean and maintainable code, and collaborating effectively across teams.
-
-### 📫 Let's Connect
-
-- 📧 Email: YakovNeumann@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/yakov-neumann)
+**Frontend:** Angular 18+, TypeScript, JavaScript, RxJS, NgRx, HTML, CSS, Ionic, PWA<br>
+**Quality and delivery:** Playwright, unit testing, CI/CD, Azure DevOps, Git, Nx, Storybook<br>
+**Legacy and migration:** VBScript, ASP.NET, AI-assisted development
